@@ -1,1 +1,3 @@
-Welcome to the LifeStealS wiki!
+LifeStealS에 대한 위키에 오신 것을 환영합니다.
+
+이 곳에서는 LifeStealS 플러그인에 대한 내부 알고리즘과 플러그인에 대한 설명을 진행합니다.
